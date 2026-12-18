@@ -8,6 +8,7 @@ Students and beginners who have never used Git or GitHub.
 ## Lessons
 1. [What is Git and GitHub?](lessons/01-what-is-git.md)
 2. [Setup](lessons/02-setup.md)
+3. [Your First Repository](lessons/03-first-repository.md)
 
 ## How to use this repo
 Read the lessons in order and try the commands yourself.
