@@ -1,6 +1,16 @@
-# Github-for-beginners-and-learning
+# GitHub for Beginners
 
+A step-by-step guide to learning Git and GitHub, with lessons and hands-on practice.
 
+## Who is this for?
+Students and beginners who have never used Git or GitHub.
 
-A beginner friendly guide for learning Git and and GitHub, with lessons and hands on exercises.
+## Lessons
+1. [What is Git and GitHub?](lessons/01-what-is-git.md)
+2. [Setup](lessons/02-setup.md)
 
+## How to use this repo
+Read the lessons in order and try the commands yourself.
+
+## Contributing
+Found a mistake or want to add something? Fork the repo and open a pull request.
