@@ -24,8 +24,9 @@ Students and beginners who have never used Git or GitHub.
 16. [GitHub Profile README](lessons/16-profile-readme.md)
 17. [GitHub Pages](lessons/17-github-pages.md)
 18. [Cheat Sheet](lessons/18-cheat-sheet.md)
+
 ## How to use this repo
 Read the lessons in order and try the commands yourself.
 
 ## Contributing
-Found a mistake or want to add something? Fork the repo and open a pull request.
+Want to help? Read [CONTRIBUTING.md](CONTRIBUTING.md) and open a pull request. Adding your name to [contributors.md](contributors.md) is a great first one.
