@@ -30,3 +30,6 @@ Read the lessons in order and try the commands yourself.
 
 ## Contributing
 Want to help? Read [CONTRIBUTING.md](CONTRIBUTING.md) and open a pull request. Adding your name to [contributors.md](contributors.md) is a great first one.
+
+## Exercises
+Practice what you learn in the [exercises](exercises/README.md) folder.
